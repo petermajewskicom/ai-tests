@@ -1,2 +1,2 @@
 # ai-tests
-Some AI tests
+Few AI tests
